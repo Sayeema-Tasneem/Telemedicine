@@ -1,50 +1,102 @@
-# Welcome to your Expo app 👋
+# 🏥 Patient Doctor Appointment App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A comprehensive React Native application for managing patient-doctor appointments with video calling capabilities.
 
-## Get started
+## 🚀 Features
 
-1. Install dependencies
+### 👤 Patient Features
+- **Book Appointment**: Browse available doctors by specialization and book appointments
+- **Patient Details**: Provide illness symptoms, age, and gender during booking
+- **My Appointments**: View all scheduled appointments with video call option
+- **Prescriptions**: Access all prescriptions from doctors with PDF export functionality
+- **Video Calls**: Start Jitsi Meet video calls with doctors
 
+### 👨‍⚕️ Doctor Features
+- **Patient Management**: View all patients who booked appointments
+- **Video Consultation**: Accept and start video calls with patients
+- **Smart Prescription**: Write prescriptions with intelligent medicine suggestions (autocomplete after 2-3 characters)
+- **Appointment Status**: Mark appointments as Cancelled, Treatment Done, or Rescheduled
+- **Patient Information**: View complete patient details including illness, age, and gender
+
+### 👨‍💼 Admin Features
+- **Dashboard Statistics**: View total doctors, patients, appointments, and completed treatments
+- **Doctor Management**: Add, edit, and delete doctors
+- **Doctor Registration**: Register new doctors with name, PIN, and specialization
+- **Specializations**: Support for General, Cardiologist, Dermatologist, Neurologist, Pediatrician, Orthopedic, Gynecologist, and ENT
+
+## 📱 How to Run
+
+1. **Install dependencies:**
    ```bash
    npm install
    ```
 
-2. Start the app
-
+2. **Start the development server:**
    ```bash
-   npx expo start
+   npm start
    ```
 
-In the output, you'll find options to open the app in a
+3. **Run on specific platform:**
+   - Android: `npm run android`
+   - iOS: `npm run ios` (Mac only)
+   - Web: `npm run web`
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## 🔐 Login Credentials
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+### Patient
+- Register first with Name, Phone, and PIN
+- Then login with the same credentials
 
-## Get a fresh project
+### Doctor (Pre-registered)
+- Name: `Dr Ravi`
+- PIN: `1111`
 
-When you're ready, run:
+### Admin
+- Name: `admin`
+- PIN: `admin`
 
-```bash
-npm run reset-project
-```
+## 🛠️ Tech Stack
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+- React Native
+- Expo
+- React Navigation
+- Expo Print (PDF export)
+- Expo Sharing
+- Picker Component
 
-## Learn more
+## 📋 Key Functionalities
 
-To learn more about developing your project with Expo, look at the following resources:
+### Medicine Autocomplete
+When doctors type prescriptions, suggestions appear after 2+ characters matching from a comprehensive medicine database.
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+### Video Calling
+Integrated Jitsi Meet for seamless video consultations between patients and doctors.
 
-## Join the community
+### PDF Export
+Patients can export their prescriptions as PDF documents for offline viewing and sharing.
 
-Join our community of developers creating universal apps.
+### Status Management
+Doctors can efficiently manage appointment status:
+- ✅ Treatment Done
+- ❌ Cancelled
+- 🔄 Rescheduled
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## 🎨 UI Features
+
+- Clean, modern interface with card-based design
+- Color-coded buttons and status indicators
+- Responsive layout for all screen sizes
+- Smooth navigation with Home and Logout buttons on all dashboards
+
+## 📝 Notes
+
+- All data is stored in-memory (resets on app restart)
+- For production use, integrate with a backend database
+- Jitsi Meet integration placeholder - implement real video calling as needed
+
+## 🤝 Support
+
+For issues or questions, please check the code comments or contact the development team.
+
+---
+Made with ❤️ for better healthcare management

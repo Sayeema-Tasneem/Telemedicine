@@ -1,13 +1,22 @@
 {
   "expo": {
     "name": "patientDoctorApp",
+    "extra": {
+      "BOOKINGS_API_URL": "http://localhost:4000/bookings",
+      "BOOKINGS_API_URL_ANDROID_EMULATOR": "http://10.0.2.2:4000/bookings",
+      "BOOKINGS_API_URL_IOS_SIMULATOR": "http://localhost:4000/bookings",
+      "BOOKINGS_API_URL_LAN": "",
+      "BOOKINGS_API_URL_PROD": "",
+      "USE_BOOKINGS_PROD": false
+    },
     "slug": "patientDoctorApp",
+    "entryPoint": "./App.min.js",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "patientdoctorapp",
     "userInterfaceStyle": "automatic",
-    "newArchEnabled": true,
+    "newArchEnabled": false,
     "ios": {
       "supportsTablet": true
     },
@@ -26,11 +35,9 @@
       "favicon": "./assets/images/favicon.png"
     },
     "plugins": [
-      "expo-router",
       [
         "expo-splash-screen",
         {
-          "image": "./assets/images/splash-icon.png",
           "imageWidth": 200,
           "resizeMode": "contain",
           "backgroundColor": "#ffffff",
@@ -38,11 +45,8 @@
             "backgroundColor": "#000000"
           }
         }
-      ]
-    ],
-    "experiments": {
-      "typedRoutes": true,
-      "reactCompiler": true
-    }
+      ],
+      "@react-native-community/datetimepicker"
+    ]
   }
 }
